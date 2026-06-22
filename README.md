@@ -1,5 +1,9 @@
 # E-Commerce Analytics Database Project
 
+
+<img width="1088" height="537" alt="project1" src="https://github.com/user-attachments/assets/1c221b92-ca5c-452e-b3ee-ebbdbaec0a99" />
+
+
 ## Project Overview
 
 The E-Commerce Analytics Database Project is designed to manage and analyze e-commerce business data efficiently. The project focuses on database design, data storage, and analytical reporting for customers, products, orders, payments, and sales performance. It enables businesses to track operations and generate valuable insights through SQL queries and database management techniques.
